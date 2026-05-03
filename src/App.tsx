@@ -89,29 +89,31 @@ export default function App() {
             transition={{ duration: 1, ease: [0.25, 0.1, 0.25, 1] }}
             className="flex-1 space-y-8"
           >
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-gold-500/30 bg-brand-navy-800/50 backdrop-blur-sm">
-              <Sparkles className="w-4 h-4 text-brand-gold-400" />
-              <span className="text-brand-gold-300 text-sm font-medium tracking-wide uppercase">Sách mới dành cho người làm Tài chính - Kế toán</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 md:px-4 md:py-2 rounded-full border border-brand-gold-500/30 bg-brand-navy-800/50 backdrop-blur-sm">
+              <Sparkles className="w-4 h-4 text-brand-gold-400 flex-shrink-0" />
+              <span className="text-brand-gold-300 text-xs md:text-sm font-medium tracking-wide uppercase whitespace-nowrap overflow-hidden text-ellipsis">Sách mới cho Tài chính - Kế toán</span>
             </div>
             
-            <h1 className="text-5xl md:text-6xl/tight font-heading font-bold text-white">
-              <span className="text-gradient-gold">AI trong</span> <br />
-              Tài chính - Kế toán
+            <h1 className="text-4xl lg:text-[3.5rem] leading-[1.1] font-heading font-bold text-white tracking-tight">
+              <span className="text-gradient-gold">AI trong</span> Tài chính - Kế toán
             </h1>
             
-            <p className="text-xl text-slate-300 font-serif italic border-l-4 border-brand-gold-500 pl-6 rounded-sm">
+            <p className="text-lg md:text-xl text-slate-300 font-serif italic border-l-4 border-brand-gold-500 pl-4 md:pl-6 rounded-sm">
               "Hiểu đúng – Ứng dụng nhanh – Dẫn đầu trong thời đại AI"
             </p>
 
-            <div className="flex flex-wrap gap-4 pt-2">
-               <div className="flex items-center gap-2 px-5 py-2.5 rounded-2xl glass-panel-dark text-slate-200 text-sm font-medium">
-                  <BookOpen className="w-5 h-5 text-brand-gold-400" /> 19 Chương
+            <div className="flex flex-wrap gap-3 pt-2">
+               <div className="flex items-center gap-2 px-4 py-2 rounded-2xl glass-panel-dark text-slate-200 text-xs md:text-sm font-medium whitespace-nowrap">
+                  <BookOpen className="w-4 h-4 text-brand-gold-400" /> 19 Chương
                </div>
-               <div className="flex items-center gap-2 px-5 py-2.5 rounded-2xl glass-panel-dark text-slate-200 text-sm font-medium">
-                  <FileText className="w-5 h-5 text-brand-gold-400" /> 120 Trang
+               <div className="flex items-center gap-2 px-4 py-2 rounded-2xl glass-panel-dark text-slate-200 text-xs md:text-sm font-medium whitespace-nowrap">
+                  <FileText className="w-4 h-4 text-brand-gold-400" /> 120 Trang
                </div>
-               <div className="flex items-center gap-2 px-5 py-2.5 rounded-2xl glass-panel-dark text-slate-200 text-sm font-medium">
-                  <Zap className="w-5 h-5 text-brand-gold-400" /> Update 2026
+               <div className="flex items-center gap-2 px-4 py-2 rounded-2xl glass-panel-dark text-slate-200 text-xs md:text-sm font-medium whitespace-nowrap">
+                  <Zap className="w-4 h-4 text-brand-gold-400" /> Update 2026
+               </div>
+               <div className="flex items-center gap-2 px-4 py-2 rounded-2xl glass-panel-dark text-slate-200 text-xs md:text-sm font-medium whitespace-nowrap">
+                  <BookMarked className="w-4 h-4 text-brand-gold-400" /> Case Study thực tế
                </div>
             </div>
             
@@ -191,8 +193,8 @@ export default function App() {
       <section className="relative z-20 w-full px-6 -mt-16 mb-20">
         <div className="max-w-4xl mx-auto glass-panel-light p-8 md:p-10 rounded-3xl shadow-[0_20px_50px_rgba(6,17,42,0.05)] border-brand-gold-400/30">
           <div className="text-center mb-8">
-            <h2 className="text-2xl md:text-3xl font-bold font-heading text-brand-navy-900 mb-2">Đăng ký nhận sách ngay</h2>
-            <p className="text-slate-500 font-medium">Sổ tay thực chiến từ kế toán viên đến CFO.</p>
+            <h2 className="text-2xl md:text-3xl font-bold font-heading text-brand-navy-900 mb-2">Đăng ký nhận sách Điện tử</h2>
+            <p className="text-slate-500 font-medium text-sm md:text-base">Sổ tay thực chiến từ kế toán viên đến CFO.</p>
           </div>
 
           {isSubmitted ? (
@@ -230,8 +232,8 @@ export default function App() {
                 </div>
               </div>
               <div className="md:col-span-3 mt-4">
-                <button disabled={isSubmitting} type="submit" className="w-full py-4 bg-gradient-to-r from-brand-gold-400 to-brand-gold-600 hover:from-brand-gold-500 hover:to-brand-gold-500 text-white font-bold rounded-2xl flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 shadow-[0_10px_20px_rgba(212,175,55,0.3)] hover:shadow-[0_15px_30px_rgba(212,175,55,0.4)] disabled:opacity-75 disabled:hover:translate-y-0 disabled:cursor-not-allowed">
-                  <span className="text-lg">{isSubmitting ? 'Đang gửi thông tin...' : 'Nhận Sách Điển Tử Miễn Phí'}</span>
+                <button disabled={isSubmitting} type="submit" className="w-full py-3.5 md:py-4 bg-gradient-to-r from-brand-gold-400 to-brand-gold-600 hover:from-brand-gold-500 hover:to-brand-gold-500 text-white font-bold rounded-2xl flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 shadow-[0_10px_20px_rgba(212,175,55,0.3)] hover:shadow-[0_15px_30px_rgba(212,175,55,0.4)] disabled:opacity-75 disabled:hover:translate-y-0 disabled:cursor-not-allowed">
+                  <span className="text-base md:text-lg">{isSubmitting ? 'Đang gửi thông tin...' : 'Nhận sách'}</span>
                   {!isSubmitting && <ArrowRight className="w-5 h-5" />}
                 </button>
               </div>
